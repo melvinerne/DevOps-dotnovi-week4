@@ -1,4 +1,5 @@
 [![codecov](https://codecov.io/github/erikkasimier/dotNOVI-2026-04/branch/feature%2Fteacher/graph/badge.svg?token=OAZGZHWM0F)](https://codecov.io/github/erikkasimier/dotNOVI-2026-04)
+[![codecov](https://codecov.io/gh/user/repo/branch/main/graph/badge.svg)](https://codecov.io/gh/user/repo)
 
 # dotNOVI Application
 

@@ -99,6 +99,16 @@ jobs:
         run: |
           # Optionally integrate Trivy or other scanning tools
           echo "Docker image scan would run here"
+  
+  deploy:
+    needs: [test, build]
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy to production
+        run: echo "Deploying..."
+
 
   security-scan:
     name: Security Scan
